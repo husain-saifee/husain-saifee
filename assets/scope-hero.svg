@@ -131,14 +131,14 @@
 
     <!-- Bottom rule & live telemetry -->
     <path d="M48,540H1052" stroke="#b8f3ff" stroke-opacity="0.16" stroke-width="1"/>
-    <text x="48" y="570" class="hud-dim">REPOS <tspan class="hud-val">14</tspan>   ·   COMMITS <tspan class="hud-val">154</tspan>   ·   PRS <tspan class="hud-val">5</tspan>   ·   CONTRIB <tspan class="hud-val">173</tspan></text>
+    <text x="48" y="570" class="hud-dim">REPOS <tspan class="hud-val">14</tspan>   ·   COMMITS <tspan class="hud-val">155</tspan>   ·   PRS <tspan class="hud-val">5</tspan>   ·   CONTRIB <tspan class="hud-val">174</tspan></text>
 
     <text x="550" y="591" text-anchor="middle" class="hud-foot">KNOT(2,3) · BAYER-4X4 HALFTONE · ZERO JS</text>
 
     <!-- Right-side full-100% language spectrum bar -->
-    <text x="1052" y="556" text-anchor="end" class="hud-dim" font-size="9.5">PY 38%  ·  JS 21%  ·  NB 15%  ·  C# 12%  ·  +14%</text>
+    <text x="1052" y="556" text-anchor="end" class="hud-dim" font-size="9.5">PY 39%  ·  JS 21%  ·  NB 15%  ·  C# 12%  ·  +14%</text>
     <rect x="796" y="564" width="256" height="6.5" rx="1" fill="#0d2236"/>
-    <rect x="796.0" y="564" width="95.0" height="6.5" rx="1" fill="#f0ffff"/><rect x="893.0" y="564" width="52.3" height="6.5" rx="1" fill="#9cebff"/><rect x="947.3" y="564" width="37.4" height="6.5" rx="1" fill="#50bad6"/><rect x="986.7" y="564" width="28.0" height="6.5" rx="1" fill="#2a7e99"/><rect x="1016.7" y="564" width="35.3" height="6.5" rx="1" fill="#1c5770"/>
+    <rect x="796.0" y="564" width="97.8" height="6.5" rx="1" fill="#f0ffff"/><rect x="895.8" y="564" width="51.5" height="6.5" rx="1" fill="#9cebff"/><rect x="949.3" y="564" width="36.7" height="6.5" rx="1" fill="#50bad6"/><rect x="988.0" y="564" width="27.4" height="6.5" rx="1" fill="#2a7e99"/><rect x="1017.4" y="564" width="34.6" height="6.5" rx="1" fill="#1c5770"/>
 
     <!-- Corner calibration brackets -->
     <path d="M20,38V20H38 M1062,20H1080V38 M20,582V600H38 M1062,600H1080V582" fill="none" stroke="#b8f3ff" stroke-opacity="0.52" stroke-width="1.5"/>
