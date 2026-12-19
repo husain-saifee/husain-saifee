@@ -1,0 +1,34 @@
+{
+  "public_repos": 14,
+  "commits": 154,
+  "prs": 5,
+  "contributions": 173,
+  "languages": [
+    {
+      "code": "PY",
+      "name": "Python",
+      "pct": 37.9
+    },
+    {
+      "code": "JS",
+      "name": "JavaScript",
+      "pct": 21.2
+    },
+    {
+      "code": "NB",
+      "name": "Jupyter Notebook",
+      "pct": 15.4
+    },
+    {
+      "code": "C#",
+      "name": "C#",
+      "pct": 11.7
+    },
+    {
+      "code": "ETC",
+      "name": "Other",
+      "pct": 13.8
+    }
+  ],
+  "updated_at": "2026-12-19"
+}
