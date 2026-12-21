@@ -3,45 +3,45 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-knot.gif" />
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-knot-light.gif" />
-  <img src="assets/hero-knot.gif" width="896" height="480" alt="Sculpted 3D trefoil knot rotating slowly" />
+  <img src="assets/hero-knot.gif" width="100%" alt="Sculpted 3D trefoil knot rotating slowly" />
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/nameplate-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/nameplate-light.svg" />
-  <img src="assets/nameplate-dark.svg" width="896" height="140" alt="Husain Saifee. India, est. 2024 — things that move, think, or break" />
+  <img src="assets/nameplate-dark.svg" width="100%" alt="Husain Saifee. India, est. 2024 — things that move, think, or break" />
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-push-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/header-push-light.svg" />
-  <img src="assets/header-push-dark.svg" width="896" height="100" alt="01 LATEST PUSH — Auto-updates from GitHub, whatever I touched last" />
+  <img src="assets/header-push-dark.svg" width="100%" alt="01 LATEST PUSH — Auto-updates from GitHub, whatever I touched last" />
 </picture>
 
 <a href="https://github.com/husain-saifee?tab=repositories">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/vinyl-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/vinyl-light.svg" />
-    <img src="assets/vinyl-dark.svg" width="896" height="276" alt="Latest push auto-updated from GitHub on a spinning vinyl turntable" />
+    <img src="assets/vinyl-dark.svg" width="100%" alt="Latest push auto-updated from GitHub on a spinning vinyl turntable" />
   </picture>
 </a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-pet-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/header-pet-light.svg" />
-  <img src="assets/header-pet-dark.svg" width="896" height="100" alt="02 COMMIT PET — Commits fill his bowl, skip 5 days and he sulks" />
+  <img src="assets/header-pet-dark.svg" width="100%" alt="02 COMMIT PET — Commits fill his bowl, skip 5 days and he sulks" />
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/pet-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/pet-light.svg" />
-  <img src="assets/pet-dark.svg" width="896" height="268" alt="Living commit pet reacting to recent public GitHub activity" />
+  <img src="assets/pet-dark.svg" width="100%" alt="Living commit pet reacting to recent public GitHub activity" />
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg" />
-  <img src="assets/divider-dark.svg" width="896" height="48" alt="" />
+  <img src="assets/divider-dark.svg" width="100%" alt="" />
 </picture>
 
 <h3>
