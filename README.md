@@ -66,6 +66,6 @@
 
 <br />
 
-<sub>live vinyl: <a href="https://github.com/OthmanAdi/commit-fm">commit-fm</a> &middot; commit pet: <a href="https://github.com/knowprasad/YourTomo">yourtomo</a> (mit)</sub>
+<sub>official Hussain-saifee: <a href="https://github.com/husain-saifee">Me</a> (mit)</sub>
 
 </div>
