@@ -2,6 +2,8 @@
 <title>commit pet &#8212; grumpy</title>
 <style>@media (prefers-reduced-motion:reduce){animate,animateTransform{display:none}}</style>
 <rect width="896" height="268" fill="#0d1117"/>
+<defs><radialGradient id="yt-horizon" cx="0.5" cy="1" r="0.62" fx="0.5" fy="1"><stop offset="0" stop-color="#d96348" stop-opacity="0.14"/><stop offset="0.65" stop-color="#d96348" stop-opacity="0.035"/><stop offset="1" stop-color="#d96348" stop-opacity="0"/></radialGradient></defs>
+<rect width="896" height="216" fill="url(#yt-horizon)"/>
 <line x1="0" y1="216" x2="896" y2="216" stroke="#302b25" stroke-width="2" stroke-dasharray="10 9"/>
 <rect shape-rendering="crispEdges" x="766" y="192" width="4" height="4" fill="#e89c84"/>
 <rect shape-rendering="crispEdges" x="770" y="196" width="4" height="4" fill="#e89c84"/>
@@ -16,7 +18,7 @@
 <rect shape-rendering="crispEdges" x="645" y="188" width="70" height="7" fill="#7d7164"/>
 <rect shape-rendering="crispEdges" x="652" y="195" width="56" height="7" fill="#7d7164"/>
 <rect shape-rendering="crispEdges" x="659" y="202" width="42" height="7" fill="#7d7164"/>
-<text x="680" y="164" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" font-weight="700" letter-spacing="0.8" fill="#d96348">EMPTY · 10D</text>
+<text x="680" y="164" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" font-weight="700" letter-spacing="0.8" fill="#d96348">EMPTY · 11D</text>
 <line x1="680" y1="169" x2="680" y2="179" stroke="#d96348" stroke-width="1.5" stroke-linecap="round" opacity="0.75"/>
 <polygon points="676.5,177 683.5,177 680,182" fill="#d96348" opacity="0.85"/>
 <g transform="translate(58,0)">
@@ -87,7 +89,7 @@
 <polygon points="116,70 136,70 125,82" fill="#1c1916"/>
 <path d="M116,70 L125,82 L136,70" fill="none" stroke="#352f28" stroke-width="1.2"/>
 <line x1="117" y1="70" x2="135" y2="70" stroke="#1c1916" stroke-width="1.8"/>
-<text x="70" y="37" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="700" fill="#ede8de">Good morning — welcome to Husain's desk</text>
+<text x="70" y="37" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="700" fill="#ede8de">Good evening — welcome to Husain's desk</text>
 <text x="70" y="57" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="500" fill="#a39a8e">Pull up a chair. He's mad I haven't committed.</text>
 </g>
 <g>
@@ -98,5 +100,5 @@
 <circle cx="696" cy="39" r="3.6" fill="#f2b24c"/>
 <text x="708" y="44" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#ede8de">Last repo: kanso-vr</text>
 </g>
-<text x="16" y="252" font-family="ui-monospace,'SF Mono','Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" font-weight="600" letter-spacing="0.4"><tspan fill="#a39a8e">STATUS: </tspan><tspan fill="#d96348" font-weight="700">GRUMPY</tspan><tspan fill="#a39a8e"> &#183; NO COMMITS IN 10D → EMPTY BOWL &#183; 177 THIS YEAR</tspan></text>
+<text x="16" y="252" font-family="ui-monospace,'SF Mono','Cascadia Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" font-weight="600" letter-spacing="0.4"><tspan fill="#a39a8e">STATUS: </tspan><tspan fill="#d96348" font-weight="700">GRUMPY</tspan><tspan fill="#a39a8e"> &#183; NO COMMITS IN 11D → EMPTY BOWL &#183; 177 THIS YEAR</tspan></text>
 </svg>
